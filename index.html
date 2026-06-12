@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jelajah Statistika</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@600;700;800;900&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* ===== ROOT ===== */
+:root{
+  --bg:#1b1024;
+  --card:#2b1633;
+  --text:#ffeefe;
+  --muted:#b68bbf;
+  --teal:#ff66c4;
+  --blue:#8ec5ff;
+  --orange:#ff9f68;
+  --yellow:#ffd166;
+  --green:#72f1b8;
+  --purple:#d9a3ff;
+}
+
+/* ===== BODY ===== */
+body{
+  margin:0;
+  font-family:'Nunito Sans',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  overflow-x:hidden;
+}
+
+/* BACKGROUND */
+body::before{
+  content:'';
+  position:fixed;
+  inset:0;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255,102,196,0.12), transparent 40%),
+    radial-gradient(circle at 80% 30%, rgba(142,197,255,0.12), transparent 45%),
+    radial-gradient(circle at 50% 90%, rgba(114,241,184,0.08), transparent 50%);
+  z-index:0;
+}
+
+/* GRID */
+body::after{
+  content:'';
+  position:fixed;
+  inset:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+  background-size:40px 40px;
+  z-index:0;
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  top:0;
+  left:0;
+  right:0;
+  height:56px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:0 14px;
+  background:rgba(0,0,0,0.35);
+  backdrop-filter:blur(10px);
+  z-index:10;
+}
+.logo{
+  font-family:'Fredoka One';
+  color:var(--teal);
+}
+.nav-links a{
+  margin-left:10px;
+  font-size:11px;
+  text-decoration:none;
+  color:var(--muted);
+}
+.nav-links a:hover{color:var(--teal)}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+  position:relative;
+  z-index:1;
+}
+
+/* TITLE */
+.hero-title{
+  font-family:'Fredoka One';
+  font-size:50px;
+}
+.hero-title span:nth-child(1){color:var(--teal)}
+.hero-title span:nth-child(2){color:var(--blue)}
+
+.hero-tagline{
+  max-width:500px;
+  color:var(--muted);
+  margin:10px 0 20px;
+}
+
+/* BUTTON */
+.btn{
+  padding:14px 30px;
+  background:linear-gradient(135deg,var(--teal),var(--blue));
+  color:#1b1024;
+  border:none;
+  border-radius:12px;
+  font-weight:900;
+  text-decoration:none;
+}
+
+/* TUJUAN */
+.tujuan{
+  background:rgba(255,255,255,0.03);
+  padding:15px;
+  border-radius:12px;
+  margin:15px 0;
+  max-width:500px;
+}
+
+/* GRID MENU */
+.menu-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:10px;
+  max-width:700px;
+  margin-top:20px;
+}
+
+.mc{
+  background:rgba(255,255,255,0.04);
+  padding:12px;
+  border-radius:12px;
+  text-decoration:none;
+  color:var(--text);
+  font-size:13px;
+  transition:.2s;
+}
+.mc:hover{
+  transform:translateY(-4px);
+  background:rgba(255,255,255,0.08);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">Jelajah Statistika</div>
+  <div class="nav-links">
+    <a href="02-pretest.html">Pretest</a>
+    <a href="03-cerita.html">Cerita</a>
+    <a href="04-materi.html">Materi</a>
+    <a href="05-simulasi.html">Simulasi</a>
+    <a href="06-latihan.html">Latihan</a>
+    <a href="07-posttest.html">Posttest</a>
+    <a href="08-developer.html">Profil</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+
+  <div class="hero-title">
+    <span>Jelajah</span> <span>Statistika</span>
+  </div>
+
+  <div class="hero-tagline">
+    Belajar Mean, Median, dan Modus dengan cara interaktif, animasi, dan game.
+  </div>
+
+  <a class="btn" href="02-pretest.html">🚀 Mulai</a>
+
+  <div class="tujuan">
+    🎯 Tujuan:
+    <br>✔ Mean, Median, Modus
+    <br>✔ Analisis data
+    <br>✔ Visualisasi statistik
+  </div>
+
+  <!-- 8 MENU -->
+  <div class="menu-grid">
+    <a class="mc" href="01-beranda.html">🏠 Beranda</a>
+    <a class="mc" href="02-pretest.html">📝 Pretest</a>
+    <a class="mc" href="03-cerita.html">📖 Cerita</a>
+    <a class="mc" href="04-materi.html">📚 Materi</a>
+    <a class="mc" href="05-simulasi.html">🔬 Simulasi</a>
+    <a class="mc" href="06-latihan.html">🎮 Latihan</a>
+    <a class="mc" href="07-posttest.html">📊 Posttest</a>
+    <a class="mc" href="08-developer.html">👤 Developer</a>
+  </div>
+
+</div>
+
+</body>
+</html>
